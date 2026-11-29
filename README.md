@@ -34,6 +34,8 @@ chmod +x install.sh
 PATH="$HOME/.local/bin:$PATH"
 ```
 
+Alternatively, you can simply restart the system after installing to fix this.
+
 ## Usage
 
 Acceptable dining courts to add to the preferred list are Wiley, Winsdor, Ford, Hillenbrand, and Earhart, each typed exactly as shown.
@@ -126,6 +128,9 @@ bf add food "Cheese Pizza"
 
 First we removed the old pizza entry, and added a new entry called "Cheese Pizza." If cheese pizza was available at Wiley, then we would see that the next time we run the command.
 
+## Demo
+
+[Video Demo Here](https://www.youtube.com/watch?v=f61PuvVFAlM)
 
 ## Roadmap
 
